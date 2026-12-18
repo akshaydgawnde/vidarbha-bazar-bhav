@@ -1,0 +1,46 @@
+{
+  "updatedAt": "2026-12-18T08:25:46.351Z",
+  "source": "Agmarknet via data.gov.in",
+  "districts": {
+    "buldhana": {
+      "cotton": {
+        "date": "2026-12-18",
+        "markets": [
+          "APMC Deoulgaon Raja"
+        ],
+        "min": 9400,
+        "max": 9675,
+        "modal": 9620
+      },
+      "soybean": {
+        "date": "2026-12-18",
+        "markets": [
+          "APMC Deoulgaon Raja",
+          "APMC Buldhana",
+          "APMC Sindkhed Raja"
+        ],
+        "min": 6600,
+        "max": 7300,
+        "modal": 7125
+      },
+      "tur": {
+        "date": "2026-12-18",
+        "markets": [
+          "APMC Deoulgaon Raja"
+        ],
+        "min": 9066,
+        "max": 9066,
+        "modal": 9066
+      },
+      "gram": {
+        "date": "2026-12-18",
+        "markets": [
+          "APMC Deoulgaon Raja"
+        ],
+        "min": 6200,
+        "max": 6601,
+        "modal": 6200
+      }
+    }
+  }
+}
