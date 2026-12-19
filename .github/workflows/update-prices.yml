@@ -3,7 +3,7 @@ name: Update mandi prices
 on:
   schedule:
     # 04:30 and 12:30 UTC = 10:00 AM and 6:00 PM IST, every day
-    - cron: "30 4,12 * * *"
+    - cron: "30 4,12,16 * * *"
   workflow_dispatch: {} # lets you run it by hand from the Actions tab
 
 permissions:
