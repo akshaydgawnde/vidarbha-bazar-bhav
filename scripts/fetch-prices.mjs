@@ -12,6 +12,9 @@ if (!API_KEY) {
 const RESOURCE = "9ef84268-d588-465a-a308-a864a43d0070";
 const OUT = "public/prices.json";
 
+// A district/crop with no fresh price keeps its last known price for this many days
+const MAX_STALE_DAYS = 14;
+
 const DISTRICTS = {
   akola: ["akola"],
   amravati: ["amravati", "amaravati"],
@@ -57,6 +60,9 @@ const num = (v) => {
   return Number.isFinite(n) && n > 0 ? n : null;
 };
 
+const avg = (xs) => xs.reduce((s, x) => s + x, 0) / xs.length;
+
+// "18/12/2026" -> "2026-12-18"
 const isoDate = (d) => {
   const m = String(d ?? "").match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
   return m ? `${m[3]}-${m[2]}-${m[1]}` : null;
@@ -81,17 +87,36 @@ function build(rows) {
         .filter((r) => r.date && r.min && r.max && r.modal);
       if (!hits.length) continue;
 
+      // keep only the latest date available for this district + crop
       const latest = hits.map((h) => h.date).sort().pop();
       const day = hits.filter((h) => h.date === latest);
-      const modal = Math.round(day.reduce((s, h) => s + h.modal, 0) / day.length);
+
+      // one price per market (a market can report several varieties)
+      const byMarket = new Map();
+      for (const h of day) {
+        const m = byMarket.get(h.market) ?? { mins: [], maxs: [], modals: [] };
+        m.mins.push(h.min);
+        m.maxs.push(h.max);
+        m.modals.push(h.modal);
+        byMarket.set(h.market, m);
+      }
+      const marketPrices = [...byMarket.entries()]
+        .map(([market, m]) => ({
+          market,
+          min: Math.min(...m.mins),
+          max: Math.max(...m.maxs),
+          modal: Math.round(avg(m.modals)),
+        }))
+        .sort((a, b) => b.modal - a.modal); // highest modal price first
 
       out[districtId] ??= {};
       out[districtId][cropId] = {
         date: latest,
-        markets: [...new Set(day.map((h) => h.market))],
-        min: Math.min(...day.map((h) => h.min)),
-        max: Math.max(...day.map((h) => h.max)),
-        modal,
+        markets: marketPrices.map((m) => m.market),
+        min: Math.min(...marketPrices.map((m) => m.min)),
+        max: Math.max(...marketPrices.map((m) => m.max)),
+        modal: Math.round(avg(marketPrices.map((m) => m.modal))),
+        marketPrices,
       };
     }
   }
@@ -115,6 +140,8 @@ if (!Object.keys(fresh).length) {
   process.exit(1);
 }
 
+// Trend arrows need yesterday's numbers: when the date moves forward,
+// the old "current" values become "prev".
 const old = await loadPrevious();
 for (const [d, crops] of Object.entries(fresh)) {
   for (const [c, cur] of Object.entries(crops)) {
@@ -130,6 +157,22 @@ for (const [d, crops] of Object.entries(fresh)) {
     }
   }
 }
+
+// Keep the last known price (with its own date) for any district/crop
+// the feed has nothing for today, unless it is too old.
+let carried = 0;
+for (const [d, crops] of Object.entries(old)) {
+  for (const [c, o] of Object.entries(crops)) {
+    if (fresh[d]?.[c]) continue;
+    const ageDays = (Date.now() - new Date(o.date).getTime()) / 86400000;
+    if (Number.isFinite(ageDays) && ageDays <= MAX_STALE_DAYS) {
+      fresh[d] ??= {};
+      fresh[d][c] = o;
+      carried++;
+    }
+  }
+}
+console.log(`Carried forward ${carried} older district/crop prices`);
 
 await mkdir("public", { recursive: true });
 await writeFile(
