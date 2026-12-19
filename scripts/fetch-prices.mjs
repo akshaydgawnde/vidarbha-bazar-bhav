@@ -133,6 +133,55 @@ async function loadPrevious() {
 
 const rows = await fetchMaharashtra();
 console.log(`Fetched ${rows.length} Maharashtra rows`);
+// ---- All crops, every APMC, per district -> public/apmc-prices.json
+{
+  const acc = {};
+  for (const r of rows) {
+    const districtId = Object.keys(DISTRICTS).find((id) =>
+      DISTRICTS[id].includes(String(r.district ?? "").trim().toLowerCase())
+    );
+    if (!districtId) continue;
+    const date = isoDate(r.arrival_date);
+    const min = num(r.min_price), max = num(r.max_price), modal = num(r.modal_price);
+    const market = String(r.market ?? "").trim();
+    const commodity = String(r.commodity ?? "").trim();
+    if (!date || !min || !max || !modal || !market || !commodity) continue;
+
+    const slot = (((acc[districtId] ??= {})[market] ??= {})[commodity] ??= {
+      date, mins: [], maxs: [], modals: [],
+    });
+    if (date > slot.date) {
+      slot.date = date; slot.mins = []; slot.maxs = []; slot.modals = [];
+    }
+    if (date === slot.date) {
+      slot.mins.push(min); slot.maxs.push(max); slot.modals.push(modal);
+    }
+  }
+
+  const allOut = {};
+  for (const [d, markets] of Object.entries(acc)) {
+    for (const [market, crops] of Object.entries(markets)) {
+      for (const [commodity, s] of Object.entries(crops)) {
+        (((allOut[d] ??= {})[market]) ??= {})[commodity] = {
+          date: s.date,
+          min: Math.min(...s.mins),
+          max: Math.max(...s.maxs),
+          modal: Math.round(avg(s.modals)),
+        };
+      }
+    }
+  }
+  await mkdir("public", { recursive: true });
+  await writeFile(
+    "public/apmc-prices.json",
+    JSON.stringify({
+      updatedAt: new Date().toISOString(),
+      source: "Agmarknet via data.gov.in",
+      districts: allOut,
+    }) + "\n"
+  );
+  console.log("Wrote public/apmc-prices.json");
+}
 
 const fresh = build(rows);
 if (!Object.keys(fresh).length) {
