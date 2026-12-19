@@ -173,7 +173,33 @@ for (const [d, crops] of Object.entries(old)) {
   }
 }
 console.log(`Carried forward ${carried} older district/crop prices`);
+// ---- Price history (last 30 reports per district/crop) -> public/price-history.json
+{
+  const HISTORY_FILE = "public/price-history.json";
+  const MAX_POINTS = 30;
+  let hist = {};
+  try {
+    hist = JSON.parse(await readFile(HISTORY_FILE, "utf8")).districts ?? {};
+  } catch {}
 
+  for (const [d, crops] of Object.entries(fresh)) {
+    for (const [c, e] of Object.entries(crops)) {
+      const list = ((hist[d] ??= {})[c] ??= []);
+      const point = { date: e.date, min: e.min, max: e.max, modal: e.modal };
+      const i = list.findIndex((p) => p.date === e.date);
+      if (i >= 0) list[i] = point;
+      else list.push(point);
+      list.sort((a, b) => a.date.localeCompare(b.date));
+      if (list.length > MAX_POINTS) list.splice(0, list.length - MAX_POINTS);
+    }
+  }
+
+  await writeFile(
+    HISTORY_FILE,
+    JSON.stringify({ updatedAt: new Date().toISOString(), districts: hist }) + "\n"
+  );
+  console.log("Wrote public/price-history.json");
+}
 await mkdir("public", { recursive: true });
 await writeFile(
   OUT,
