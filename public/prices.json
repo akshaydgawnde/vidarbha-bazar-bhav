@@ -1,7 +1,116 @@
 {
-  "updatedAt": "2026-12-26T17:46:49.861Z",
+  "updatedAt": "2026-12-27T11:20:09.662Z",
   "source": "Agmarknet via data.gov.in",
   "districts": {
+    "nagpur": {
+      "cotton": {
+        "date": "2026-12-27",
+        "markets": [
+          "APMC Katol"
+        ],
+        "min": 9000,
+        "max": 9300,
+        "modal": 9250,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 9000,
+            "max": 9300,
+            "modal": 9250
+          }
+        ],
+        "prevMin": 9000,
+        "prevMax": 9400,
+        "prevModal": 9285
+      },
+      "soybean": {
+        "date": "2026-12-27",
+        "markets": [
+          "APMC Katol"
+        ],
+        "min": 7300,
+        "max": 7601,
+        "modal": 7500,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 7300,
+            "max": 7601,
+            "modal": 7500
+          }
+        ],
+        "prevMin": 7100,
+        "prevMax": 7365,
+        "prevModal": 7298
+      },
+      "tur": {
+        "date": "2026-12-27",
+        "markets": [
+          "APMC Katol"
+        ],
+        "min": 8450,
+        "max": 9400,
+        "modal": 9000,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 8450,
+            "max": 9400,
+            "modal": 9000
+          }
+        ],
+        "prevMin": 7500,
+        "prevMax": 8210,
+        "prevModal": 8000
+      },
+      "gram": {
+        "date": "2026-12-27",
+        "markets": [
+          "APMC Katol"
+        ],
+        "min": 5960,
+        "max": 7200,
+        "modal": 6800,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 5960,
+            "max": 7200,
+            "modal": 6800
+          }
+        ],
+        "prevMin": 6000,
+        "prevMax": 7435,
+        "prevModal": 7088
+      },
+      "orange": {
+        "date": "2026-12-26",
+        "markets": [
+          "APMC Nagpur",
+          "APMC Hingna"
+        ],
+        "min": 1500,
+        "max": 4500,
+        "modal": 3134,
+        "marketPrices": [
+          {
+            "market": "APMC Nagpur",
+            "min": 2000,
+            "max": 4500,
+            "modal": 3875
+          },
+          {
+            "market": "APMC Hingna",
+            "min": 1500,
+            "max": 3500,
+            "modal": 2393
+          }
+        ],
+        "prevMin": 2500,
+        "prevMax": 3000,
+        "prevModal": 2750
+      }
+    },
     "akola": {
       "cotton": {
         "date": "2026-12-26",
@@ -276,136 +385,6 @@
         "prevMin": 6000,
         "prevMax": 6700,
         "prevModal": 6400
-      }
-    },
-    "nagpur": {
-      "cotton": {
-        "date": "2026-12-26",
-        "markets": [
-          "APMC Bhiwapur",
-          "APMC Umared",
-          "APMC Parshiwani"
-        ],
-        "min": 9000,
-        "max": 9400,
-        "modal": 9285,
-        "marketPrices": [
-          {
-            "market": "APMC Bhiwapur",
-            "min": 9300,
-            "max": 9400,
-            "modal": 9350
-          },
-          {
-            "market": "APMC Umared",
-            "min": 9300,
-            "max": 9360,
-            "modal": 9330
-          },
-          {
-            "market": "APMC Parshiwani",
-            "min": 9000,
-            "max": 9250,
-            "modal": 9175
-          }
-        ],
-        "prevMin": 9100,
-        "prevMax": 9370,
-        "prevModal": 9223
-      },
-      "soybean": {
-        "date": "2026-12-26",
-        "markets": [
-          "APMC Nagpur"
-        ],
-        "min": 7100,
-        "max": 7365,
-        "modal": 7298,
-        "marketPrices": [
-          {
-            "market": "APMC Nagpur",
-            "min": 7100,
-            "max": 7365,
-            "modal": 7298
-          }
-        ],
-        "prevMin": 7250,
-        "prevMax": 7475,
-        "prevModal": 7378
-      },
-      "orange": {
-        "date": "2026-12-26",
-        "markets": [
-          "APMC Nagpur",
-          "APMC Hingna"
-        ],
-        "min": 1500,
-        "max": 4500,
-        "modal": 3134,
-        "marketPrices": [
-          {
-            "market": "APMC Nagpur",
-            "min": 2000,
-            "max": 4500,
-            "modal": 3875
-          },
-          {
-            "market": "APMC Hingna",
-            "min": 1500,
-            "max": 3500,
-            "modal": 2393
-          }
-        ],
-        "prevMin": 2500,
-        "prevMax": 3000,
-        "prevModal": 2750
-      },
-      "tur": {
-        "date": "2026-12-26",
-        "markets": [
-          "APMC Umared"
-        ],
-        "min": 7500,
-        "max": 8210,
-        "modal": 8000,
-        "marketPrices": [
-          {
-            "market": "APMC Umared",
-            "min": 7500,
-            "max": 8210,
-            "modal": 8000
-          }
-        ],
-        "prevMin": 8450,
-        "prevMax": 9300,
-        "prevModal": 8975
-      },
-      "gram": {
-        "date": "2026-12-26",
-        "markets": [
-          "APMC Nagpur",
-          "APMC Umared"
-        ],
-        "min": 6000,
-        "max": 7435,
-        "modal": 7088,
-        "marketPrices": [
-          {
-            "market": "APMC Nagpur",
-            "min": 7000,
-            "max": 7435,
-            "modal": 7326
-          },
-          {
-            "market": "APMC Umared",
-            "min": 6000,
-            "max": 7290,
-            "modal": 6850
-          }
-        ],
-        "prevMin": 6400,
-        "prevMax": 7415,
-        "prevModal": 7050
       }
     },
     "wardha": {
