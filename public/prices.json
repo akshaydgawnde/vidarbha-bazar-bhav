@@ -1,7 +1,131 @@
 {
-  "updatedAt": "2026-12-31T12:35:56.611Z",
+  "updatedAt": "2026-12-31T22:00:34.207Z",
   "source": "Agmarknet via data.gov.in",
   "districts": {
+    "yavatmal": {
+      "tur": {
+        "date": "2026-12-31",
+        "markets": [
+          "APMC Pusad"
+        ],
+        "min": 8600,
+        "max": 9170,
+        "modal": 8970,
+        "marketPrices": [
+          {
+            "market": "APMC Pusad",
+            "min": 8600,
+            "max": 9170,
+            "modal": 8970
+          }
+        ],
+        "prevMin": 7201,
+        "prevMax": 9705,
+        "prevModal": 9041
+      },
+      "cotton": {
+        "date": "2026-12-31",
+        "markets": [
+          "APMC Ralegaon"
+        ],
+        "min": 9100,
+        "max": 9485,
+        "modal": 9400,
+        "marketPrices": [
+          {
+            "market": "APMC Ralegaon",
+            "min": 9100,
+            "max": 9485,
+            "modal": 9400
+          }
+        ],
+        "prevMin": 8650,
+        "prevMax": 9435,
+        "prevModal": 9168
+      },
+      "soybean": {
+        "date": "2026-12-31",
+        "markets": [
+          "APMC Digras",
+          "APMC Vani",
+          "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
+          "APMC Ralegaon",
+          "APMC Yavatmal",
+          "APMC Umarkhed",
+          "Umarked(Danki)"
+        ],
+        "min": 5000,
+        "max": 7650,
+        "modal": 7307,
+        "marketPrices": [
+          {
+            "market": "APMC Digras",
+            "min": 7480,
+            "max": 7650,
+            "modal": 7585
+          },
+          {
+            "market": "APMC Vani",
+            "min": 7400,
+            "max": 7540,
+            "modal": 7500
+          },
+          {
+            "market": "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
+            "min": 5000,
+            "max": 7550,
+            "modal": 7313
+          },
+          {
+            "market": "APMC Ralegaon",
+            "min": 7100,
+            "max": 7315,
+            "modal": 7300
+          },
+          {
+            "market": "APMC Yavatmal",
+            "min": 6900,
+            "max": 7605,
+            "modal": 7252
+          },
+          {
+            "market": "APMC Umarkhed",
+            "min": 7000,
+            "max": 7200,
+            "modal": 7100
+          },
+          {
+            "market": "Umarked(Danki)",
+            "min": 7000,
+            "max": 7200,
+            "modal": 7100
+          }
+        ],
+        "prevMin": 6000,
+        "prevMax": 7800,
+        "prevModal": 7282
+      },
+      "gram": {
+        "date": "2026-12-31",
+        "markets": [
+          "APMC Vani"
+        ],
+        "min": 7280,
+        "max": 7280,
+        "modal": 7280,
+        "marketPrices": [
+          {
+            "market": "APMC Vani",
+            "min": 7280,
+            "max": 7280,
+            "modal": 7280
+          }
+        ],
+        "prevMin": 6300,
+        "prevMax": 7220,
+        "prevModal": 7010
+      }
+    },
     "akola": {
       "cotton": {
         "date": "2026-12-31",
@@ -131,158 +255,6 @@
         "prevMin": 6510,
         "prevMax": 7655,
         "prevModal": 7300
-      }
-    },
-    "yavatmal": {
-      "cotton": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Ralegaon"
-        ],
-        "min": 9100,
-        "max": 9485,
-        "modal": 9400,
-        "marketPrices": [
-          {
-            "market": "APMC Ralegaon",
-            "min": 9100,
-            "max": 9485,
-            "modal": 9400
-          }
-        ],
-        "prevMin": 8650,
-        "prevMax": 9435,
-        "prevModal": 9168
-      },
-      "soybean": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Digras",
-          "APMC Vani",
-          "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-          "APMC Ralegaon",
-          "APMC Yavatmal",
-          "APMC Umarkhed",
-          "Umarked(Danki)"
-        ],
-        "min": 5000,
-        "max": 7650,
-        "modal": 7307,
-        "marketPrices": [
-          {
-            "market": "APMC Digras",
-            "min": 7480,
-            "max": 7650,
-            "modal": 7585
-          },
-          {
-            "market": "APMC Vani",
-            "min": 7400,
-            "max": 7540,
-            "modal": 7500
-          },
-          {
-            "market": "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-            "min": 5000,
-            "max": 7550,
-            "modal": 7313
-          },
-          {
-            "market": "APMC Ralegaon",
-            "min": 7100,
-            "max": 7315,
-            "modal": 7300
-          },
-          {
-            "market": "APMC Yavatmal",
-            "min": 6900,
-            "max": 7605,
-            "modal": 7252
-          },
-          {
-            "market": "APMC Umarkhed",
-            "min": 7000,
-            "max": 7200,
-            "modal": 7100
-          },
-          {
-            "market": "Umarked(Danki)",
-            "min": 7000,
-            "max": 7200,
-            "modal": 7100
-          }
-        ],
-        "prevMin": 6000,
-        "prevMax": 7800,
-        "prevModal": 7282
-      },
-      "tur": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Digras",
-          "APMC Vani",
-          "APMC Pusad",
-          "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-          "APMC Yavatmal"
-        ],
-        "min": 7900,
-        "max": 9375,
-        "modal": 9052,
-        "marketPrices": [
-          {
-            "market": "APMC Digras",
-            "min": 8795,
-            "max": 9375,
-            "modal": 9265
-          },
-          {
-            "market": "APMC Vani",
-            "min": 9000,
-            "max": 9300,
-            "modal": 9150
-          },
-          {
-            "market": "APMC Pusad",
-            "min": 8600,
-            "max": 9170,
-            "modal": 8970
-          },
-          {
-            "market": "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-            "min": 7900,
-            "max": 9300,
-            "modal": 8940
-          },
-          {
-            "market": "APMC Yavatmal",
-            "min": 8500,
-            "max": 9370,
-            "modal": 8935
-          }
-        ],
-        "prevMin": 7201,
-        "prevMax": 9705,
-        "prevModal": 9041
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Vani"
-        ],
-        "min": 7280,
-        "max": 7280,
-        "modal": 7280,
-        "marketPrices": [
-          {
-            "market": "APMC Vani",
-            "min": 7280,
-            "max": 7280,
-            "modal": 7280
-          }
-        ],
-        "prevMin": 6300,
-        "prevMax": 7220,
-        "prevModal": 7010
       }
     },
     "nagpur": {
