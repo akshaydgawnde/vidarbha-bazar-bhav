@@ -1,27 +1,212 @@
 {
-  "updatedAt": "2026-12-31T22:00:34.207Z",
+  "updatedAt": "2027-01-01T13:01:50.111Z",
   "source": "Agmarknet via data.gov.in",
   "districts": {
-    "yavatmal": {
-      "tur": {
-        "date": "2026-12-31",
+    "akola": {
+      "cotton": {
+        "date": "2027-01-01",
         "markets": [
-          "APMC Pusad"
+          "APMC Akola",
+          "Akola(Borgaon Manju)"
         ],
-        "min": 8600,
-        "max": 9170,
-        "modal": 8970,
+        "min": 9300,
+        "max": 9650,
+        "modal": 9550,
         "marketPrices": [
           {
-            "market": "APMC Pusad",
-            "min": 8600,
-            "max": 9170,
-            "modal": 8970
+            "market": "APMC Akola",
+            "min": 9550,
+            "max": 9550,
+            "modal": 9550
+          },
+          {
+            "market": "Akola(Borgaon Manju)",
+            "min": 9300,
+            "max": 9650,
+            "modal": 9550
           }
         ],
-        "prevMin": 7201,
-        "prevMax": 9705,
-        "prevModal": 9041
+        "prevMin": 9350,
+        "prevMax": 9700,
+        "prevModal": 9500
+      },
+      "soybean": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Murtizapur"
+        ],
+        "min": 7000,
+        "max": 7700,
+        "modal": 7350,
+        "marketPrices": [
+          {
+            "market": "APMC Murtizapur",
+            "min": 7000,
+            "max": 7700,
+            "modal": 7350
+          }
+        ],
+        "prevMin": 6900,
+        "prevMax": 7680,
+        "prevModal": 7360
+      },
+      "tur": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Murtizapur"
+        ],
+        "min": 9200,
+        "max": 9750,
+        "modal": 9475,
+        "marketPrices": [
+          {
+            "market": "APMC Murtizapur",
+            "min": 9200,
+            "max": 9750,
+            "modal": 9475
+          }
+        ],
+        "prevMin": 7000,
+        "prevMax": 10000,
+        "prevModal": 8763
+      },
+      "gram": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Murtizapur"
+        ],
+        "min": 7400,
+        "max": 7665,
+        "modal": 7535,
+        "marketPrices": [
+          {
+            "market": "APMC Murtizapur",
+            "min": 7400,
+            "max": 7665,
+            "modal": 7535
+          }
+        ],
+        "prevMin": 5400,
+        "prevMax": 7525,
+        "prevModal": 6905
+      }
+    },
+    "yavatmal": {
+      "soybean": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Digras",
+          "APMC Vani",
+          "APMC Babhulgaon",
+          "APMC Ghatanji",
+          "APMC Yavatmal",
+          "APMC Umarkhed",
+          "Umarked(Danki)"
+        ],
+        "min": 6600,
+        "max": 7740,
+        "modal": 7338,
+        "marketPrices": [
+          {
+            "market": "APMC Digras",
+            "min": 7545,
+            "max": 7740,
+            "modal": 7635
+          },
+          {
+            "market": "APMC Vani",
+            "min": 7200,
+            "max": 7600,
+            "modal": 7500
+          },
+          {
+            "market": "APMC Babhulgaon",
+            "min": 7201,
+            "max": 7670,
+            "modal": 7451
+          },
+          {
+            "market": "APMC Ghatanji",
+            "min": 7000,
+            "max": 7655,
+            "modal": 7450
+          },
+          {
+            "market": "APMC Yavatmal",
+            "min": 6600,
+            "max": 7655,
+            "modal": 7127
+          },
+          {
+            "market": "APMC Umarkhed",
+            "min": 7000,
+            "max": 7200,
+            "modal": 7100
+          },
+          {
+            "market": "Umarked(Danki)",
+            "min": 7000,
+            "max": 7200,
+            "modal": 7100
+          }
+        ],
+        "prevMin": 5000,
+        "prevMax": 7650,
+        "prevModal": 7307
+      },
+      "tur": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Ghatanji",
+          "APMC Yavatmal",
+          "APMC Vani"
+        ],
+        "min": 8450,
+        "max": 9620,
+        "modal": 9020,
+        "marketPrices": [
+          {
+            "market": "APMC Ghatanji",
+            "min": 8450,
+            "max": 9200,
+            "modal": 9150
+          },
+          {
+            "market": "APMC Yavatmal",
+            "min": 8500,
+            "max": 9620,
+            "modal": 9060
+          },
+          {
+            "market": "APMC Vani",
+            "min": 8500,
+            "max": 9200,
+            "modal": 8850
+          }
+        ],
+        "prevMin": 8600,
+        "prevMax": 9170,
+        "prevModal": 8970
+      },
+      "gram": {
+        "date": "2027-01-01",
+        "markets": [
+          "Umarked(Danki)"
+        ],
+        "min": 6000,
+        "max": 6300,
+        "modal": 6150,
+        "marketPrices": [
+          {
+            "market": "Umarked(Danki)",
+            "min": 6000,
+            "max": 6300,
+            "modal": 6150
+          }
+        ],
+        "prevMin": 7280,
+        "prevMax": 7280,
+        "prevModal": 7280
       },
       "cotton": {
         "date": "2026-12-31",
@@ -42,222 +227,124 @@
         "prevMin": 8650,
         "prevMax": 9435,
         "prevModal": 9168
-      },
-      "soybean": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Digras",
-          "APMC Vani",
-          "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-          "APMC Ralegaon",
-          "APMC Yavatmal",
-          "APMC Umarkhed",
-          "Umarked(Danki)"
-        ],
-        "min": 5000,
-        "max": 7650,
-        "modal": 7307,
-        "marketPrices": [
-          {
-            "market": "APMC Digras",
-            "min": 7480,
-            "max": 7650,
-            "modal": 7585
-          },
-          {
-            "market": "APMC Vani",
-            "min": 7400,
-            "max": 7540,
-            "modal": 7500
-          },
-          {
-            "market": "Mahesh Krushi Utpanna Bazar, Digras, Dist Yeotmal",
-            "min": 5000,
-            "max": 7550,
-            "modal": 7313
-          },
-          {
-            "market": "APMC Ralegaon",
-            "min": 7100,
-            "max": 7315,
-            "modal": 7300
-          },
-          {
-            "market": "APMC Yavatmal",
-            "min": 6900,
-            "max": 7605,
-            "modal": 7252
-          },
-          {
-            "market": "APMC Umarkhed",
-            "min": 7000,
-            "max": 7200,
-            "modal": 7100
-          },
-          {
-            "market": "Umarked(Danki)",
-            "min": 7000,
-            "max": 7200,
-            "modal": 7100
-          }
-        ],
-        "prevMin": 6000,
-        "prevMax": 7800,
-        "prevModal": 7282
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Vani"
-        ],
-        "min": 7280,
-        "max": 7280,
-        "modal": 7280,
-        "marketPrices": [
-          {
-            "market": "APMC Vani",
-            "min": 7280,
-            "max": 7280,
-            "modal": 7280
-          }
-        ],
-        "prevMin": 6300,
-        "prevMax": 7220,
-        "prevModal": 7010
-      }
-    },
-    "akola": {
-      "cotton": {
-        "date": "2026-12-31",
-        "markets": [
-          "Akola(Borgaon Manju)",
-          "APMC Akola"
-        ],
-        "min": 9350,
-        "max": 9700,
-        "modal": 9500,
-        "marketPrices": [
-          {
-            "market": "Akola(Borgaon Manju)",
-            "min": 9350,
-            "max": 9700,
-            "modal": 9550
-          },
-          {
-            "market": "APMC Akola",
-            "min": 9400,
-            "max": 9479,
-            "modal": 9450
-          }
-        ],
-        "prevMin": 9225,
-        "prevMax": 9985,
-        "prevModal": 9617
-      },
-      "soybean": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Akola",
-          "APMC Murtizapur",
-          "APMC Telhara"
-        ],
-        "min": 6900,
-        "max": 7680,
-        "modal": 7360,
-        "marketPrices": [
-          {
-            "market": "APMC Akola",
-            "min": 6900,
-            "max": 7520,
-            "modal": 7400
-          },
-          {
-            "market": "APMC Murtizapur",
-            "min": 7000,
-            "max": 7680,
-            "modal": 7340
-          },
-          {
-            "market": "APMC Telhara",
-            "min": 7000,
-            "max": 7450,
-            "modal": 7340
-          }
-        ],
-        "prevMin": 6250,
-        "prevMax": 7575,
-        "prevModal": 7363
-      },
-      "tur": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Telhara",
-          "APMC Murtizapur",
-          "APMC Akola"
-        ],
-        "min": 7000,
-        "max": 10000,
-        "modal": 8763,
-        "marketPrices": [
-          {
-            "market": "APMC Telhara",
-            "min": 8800,
-            "max": 9150,
-            "modal": 9040
-          },
-          {
-            "market": "APMC Murtizapur",
-            "min": 8500,
-            "max": 8900,
-            "modal": 8700
-          },
-          {
-            "market": "APMC Akola",
-            "min": 7000,
-            "max": 10000,
-            "modal": 8550
-          }
-        ],
-        "prevMin": 8650,
-        "prevMax": 10060,
-        "prevModal": 9538
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Murtizapur",
-          "APMC Telhara",
-          "APMC Akola"
-        ],
-        "min": 5400,
-        "max": 7525,
-        "modal": 6905,
-        "marketPrices": [
-          {
-            "market": "APMC Murtizapur",
-            "min": 7370,
-            "max": 7525,
-            "modal": 7450
-          },
-          {
-            "market": "APMC Telhara",
-            "min": 6800,
-            "max": 7100,
-            "modal": 6940
-          },
-          {
-            "market": "APMC Akola",
-            "min": 5400,
-            "max": 7295,
-            "modal": 6325
-          }
-        ],
-        "prevMin": 6510,
-        "prevMax": 7655,
-        "prevModal": 7300
       }
     },
     "nagpur": {
+      "soybean": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Katol",
+          "APMC Nagpur",
+          "APMC Savner"
+        ],
+        "min": 7200,
+        "max": 7781,
+        "modal": 7471,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 7560,
+            "max": 7781,
+            "modal": 7600
+          },
+          {
+            "market": "APMC Nagpur",
+            "min": 7250,
+            "max": 7600,
+            "modal": 7512
+          },
+          {
+            "market": "APMC Savner",
+            "min": 7200,
+            "max": 7350,
+            "modal": 7300
+          }
+        ],
+        "prevMin": 7000,
+        "prevMax": 7640,
+        "prevModal": 7369
+      },
+      "orange": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Nagpur"
+        ],
+        "min": 2000,
+        "max": 4000,
+        "modal": 3500,
+        "marketPrices": [
+          {
+            "market": "APMC Nagpur",
+            "min": 2000,
+            "max": 4000,
+            "modal": 3500
+          }
+        ],
+        "prevMin": 2000,
+        "prevMax": 4000,
+        "prevModal": 2917
+      },
+      "tur": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Nagpur",
+          "APMC Katol",
+          "APMC Savner"
+        ],
+        "min": 7400,
+        "max": 9751,
+        "modal": 8829,
+        "marketPrices": [
+          {
+            "market": "APMC Nagpur",
+            "min": 8500,
+            "max": 9751,
+            "modal": 9438
+          },
+          {
+            "market": "APMC Katol",
+            "min": 8450,
+            "max": 9450,
+            "modal": 8750
+          },
+          {
+            "market": "APMC Savner",
+            "min": 7400,
+            "max": 9000,
+            "modal": 8300
+          }
+        ],
+        "prevMin": 7500,
+        "prevMax": 9500,
+        "prevModal": 8649
+      },
+      "gram": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Katol",
+          "APMC Nagpur"
+        ],
+        "min": 6200,
+        "max": 7620,
+        "modal": 7437,
+        "marketPrices": [
+          {
+            "market": "APMC Katol",
+            "min": 6200,
+            "max": 7620,
+            "modal": 7450
+          },
+          {
+            "market": "APMC Nagpur",
+            "min": 7000,
+            "max": 7565,
+            "modal": 7424
+          }
+        ],
+        "prevMin": 6250,
+        "prevMax": 7625,
+        "prevModal": 7176
+      },
       "cotton": {
         "date": "2026-12-31",
         "markets": [
@@ -298,152 +385,118 @@
         "prevMin": 9000,
         "prevMax": 9320,
         "prevModal": 9192
-      },
-      "soybean": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Katol",
-          "APMC Savner",
-          "APMC Nagpur",
-          "APMC Umared"
-        ],
-        "min": 7000,
-        "max": 7640,
-        "modal": 7369,
-        "marketPrices": [
-          {
-            "market": "APMC Katol",
-            "min": 7300,
-            "max": 7640,
-            "modal": 7500
-          },
-          {
-            "market": "APMC Savner",
-            "min": 7170,
-            "max": 7470,
-            "modal": 7350
-          },
-          {
-            "market": "APMC Nagpur",
-            "min": 7200,
-            "max": 7535,
-            "modal": 7314
-          },
-          {
-            "market": "APMC Umared",
-            "min": 7000,
-            "max": 7580,
-            "modal": 7310
-          }
-        ],
-        "prevMin": 7000,
-        "prevMax": 7557,
-        "prevModal": 7347
-      },
-      "orange": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Nagpur",
-          "APMC Hingna"
-        ],
-        "min": 2000,
-        "max": 4000,
-        "modal": 2917,
-        "marketPrices": [
-          {
-            "market": "APMC Nagpur",
-            "min": 2000,
-            "max": 4000,
-            "modal": 3500
-          },
-          {
-            "market": "APMC Hingna",
-            "min": 2000,
-            "max": 3000,
-            "modal": 2333
-          }
-        ],
-        "prevMin": 3500,
-        "prevMax": 4000,
-        "prevModal": 3875
-      },
-      "tur": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Katol",
-          "APMC Nagpur",
-          "APMC Savner",
-          "APMC Umared"
-        ],
-        "min": 7500,
-        "max": 9500,
-        "modal": 8649,
-        "marketPrices": [
-          {
-            "market": "APMC Katol",
-            "min": 8450,
-            "max": 9500,
-            "modal": 9000
-          },
-          {
-            "market": "APMC Nagpur",
-            "min": 8200,
-            "max": 9451,
-            "modal": 8793
-          },
-          {
-            "market": "APMC Savner",
-            "min": 7500,
-            "max": 9100,
-            "modal": 8488
-          },
-          {
-            "market": "APMC Umared",
-            "min": 7500,
-            "max": 8820,
-            "modal": 8315
-          }
-        ],
-        "prevMin": 7800,
-        "prevMax": 9312,
-        "prevModal": 8775
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Nagpur",
-          "APMC Katol",
-          "APMC Umared"
-        ],
-        "min": 6250,
-        "max": 7625,
-        "modal": 7176,
-        "marketPrices": [
-          {
-            "market": "APMC Nagpur",
-            "min": 7000,
-            "max": 7452,
-            "modal": 7339
-          },
-          {
-            "market": "APMC Katol",
-            "min": 6250,
-            "max": 7625,
-            "modal": 7250
-          },
-          {
-            "market": "APMC Umared",
-            "min": 6500,
-            "max": 7230,
-            "modal": 6940
-          }
-        ],
-        "prevMin": 6100,
-        "prevMax": 7426,
-        "prevModal": 7210
       }
     },
     "wardha": {
+      "soybean": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Ashti",
+          "APMC Pulgaon",
+          "Ashti(Karanja)",
+          "Sindi (Selu)",
+          "APMC Hinganghat"
+        ],
+        "min": 6700,
+        "max": 7735,
+        "modal": 7416,
+        "marketPrices": [
+          {
+            "market": "APMC Ashti",
+            "min": 7630,
+            "max": 7630,
+            "modal": 7630
+          },
+          {
+            "market": "APMC Pulgaon",
+            "min": 7385,
+            "max": 7735,
+            "modal": 7550
+          },
+          {
+            "market": "Ashti(Karanja)",
+            "min": 7400,
+            "max": 7650,
+            "modal": 7500
+          },
+          {
+            "market": "Sindi (Selu)",
+            "min": 7000,
+            "max": 7600,
+            "modal": 7300
+          },
+          {
+            "market": "APMC Hinganghat",
+            "min": 6700,
+            "max": 7700,
+            "modal": 7100
+          }
+        ],
+        "prevMin": 6905,
+        "prevMax": 7605,
+        "prevModal": 7368
+      },
+      "tur": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Hinganghat",
+          "APMC Ashti",
+          "Sindi (Selu)"
+        ],
+        "min": 8450,
+        "max": 9810,
+        "modal": 8960,
+        "marketPrices": [
+          {
+            "market": "APMC Hinganghat",
+            "min": 9300,
+            "max": 9810,
+            "modal": 9500
+          },
+          {
+            "market": "APMC Ashti",
+            "min": 8730,
+            "max": 8730,
+            "modal": 8730
+          },
+          {
+            "market": "Sindi (Selu)",
+            "min": 8450,
+            "max": 8955,
+            "modal": 8650
+          }
+        ],
+        "prevMin": 8450,
+        "prevMax": 8870,
+        "prevModal": 8735
+      },
+      "gram": {
+        "date": "2027-01-01",
+        "markets": [
+          "APMC Hinganghat",
+          "Sindi (Selu)"
+        ],
+        "min": 6505,
+        "max": 7700,
+        "modal": 6753,
+        "marketPrices": [
+          {
+            "market": "APMC Hinganghat",
+            "min": 6600,
+            "max": 7700,
+            "modal": 7000
+          },
+          {
+            "market": "Sindi (Selu)",
+            "min": 6505,
+            "max": 6505,
+            "modal": 6505
+          }
+        ],
+        "prevMin": 6500,
+        "prevMax": 7000,
+        "prevModal": 6700
+      },
       "cotton": {
         "date": "2026-12-31",
         "markets": [
@@ -477,97 +530,153 @@
         "prevMin": 8900,
         "prevMax": 9610,
         "prevModal": 9318
-      },
+      }
+    },
+    "buldhana": {
       "soybean": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "markets": [
-          "Ashti(Karanja)",
-          "APMC Ashti",
-          "APMC Pulgaon",
-          "Sindi (Selu)"
+          "APMC Mehekar",
+          "APMC Malkapur",
+          "APMC Khamgaon",
+          "Jalgaon Jamod(Aasalgaon)",
+          "APMC Buldhana",
+          "APMC Sindkhed Raja"
         ],
-        "min": 6905,
-        "max": 7605,
-        "modal": 7368,
+        "min": 5800,
+        "max": 7765,
+        "modal": 7314,
         "marketPrices": [
           {
-            "market": "Ashti(Karanja)",
-            "min": 7400,
-            "max": 7605,
-            "modal": 7500
-          },
-          {
-            "market": "APMC Ashti",
-            "min": 7470,
-            "max": 7470,
-            "modal": 7470
-          },
-          {
-            "market": "APMC Pulgaon",
-            "min": 6905,
-            "max": 7395,
-            "modal": 7300
-          },
-          {
-            "market": "Sindi (Selu)",
+            "market": "APMC Mehekar",
             "min": 7000,
-            "max": 7450,
+            "max": 7765,
+            "modal": 7550
+          },
+          {
+            "market": "APMC Malkapur",
+            "min": 5800,
+            "max": 7625,
+            "modal": 7385
+          },
+          {
+            "market": "APMC Khamgaon",
+            "min": 7050,
+            "max": 7650,
+            "modal": 7350
+          },
+          {
+            "market": "Jalgaon Jamod(Aasalgaon)",
+            "min": 7000,
+            "max": 7400,
+            "modal": 7200
+          },
+          {
+            "market": "APMC Buldhana",
+            "min": 7000,
+            "max": 7400,
+            "modal": 7200
+          },
+          {
+            "market": "APMC Sindkhed Raja",
+            "min": 6900,
+            "max": 7500,
             "modal": 7200
           }
         ],
         "prevMin": 6600,
-        "prevMax": 7625,
-        "prevModal": 7346
+        "prevMax": 7730,
+        "prevModal": 7288
       },
       "tur": {
-        "date": "2026-12-31",
+        "date": "2027-01-01",
         "markets": [
-          "APMC Ashti",
-          "Sindi (Selu)"
+          "Jalgaon Jamod(Aasalgaon)",
+          "APMC Mehekar",
+          "APMC Malkapur",
+          "APMC Buldhana",
+          "APMC Khamgaon"
         ],
-        "min": 8450,
-        "max": 8870,
-        "modal": 8735,
+        "min": 7000,
+        "max": 9900,
+        "modal": 8871,
         "marketPrices": [
           {
-            "market": "APMC Ashti",
-            "min": 8870,
-            "max": 8870,
-            "modal": 8870
+            "market": "Jalgaon Jamod(Aasalgaon)",
+            "min": 9000,
+            "max": 9400,
+            "modal": 9200
           },
           {
-            "market": "Sindi (Selu)",
-            "min": 8450,
-            "max": 8700,
-            "modal": 8600
-          }
-        ],
-        "prevMin": 7800,
-        "prevMax": 9975,
-        "prevModal": 8989
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "Sindi (Selu)"
-        ],
-        "min": 6500,
-        "max": 7000,
-        "modal": 6700,
-        "marketPrices": [
+            "market": "APMC Mehekar",
+            "min": 8500,
+            "max": 9165,
+            "modal": 9000
+          },
           {
-            "market": "Sindi (Selu)",
-            "min": 6500,
-            "max": 7000,
-            "modal": 6700
+            "market": "APMC Malkapur",
+            "min": 8000,
+            "max": 9900,
+            "modal": 8900
+          },
+          {
+            "market": "APMC Buldhana",
+            "min": 8500,
+            "max": 9200,
+            "modal": 8850
+          },
+          {
+            "market": "APMC Khamgaon",
+            "min": 7000,
+            "max": 9750,
+            "modal": 8406
           }
         ],
         "prevMin": 6500,
-        "prevMax": 7575,
-        "prevModal": 6933
-      }
-    },
-    "buldhana": {
+        "prevMax": 9500,
+        "prevModal": 8375
+      },
+      "gram": {
+        "date": "2027-01-01",
+        "markets": [
+          "Jalgaon Jamod(Aasalgaon)",
+          "APMC Khamgaon",
+          "APMC Mehekar",
+          "APMC Malkapur"
+        ],
+        "min": 5000,
+        "max": 7700,
+        "modal": 6806,
+        "marketPrices": [
+          {
+            "market": "Jalgaon Jamod(Aasalgaon)",
+            "min": 7000,
+            "max": 7400,
+            "modal": 7200
+          },
+          {
+            "market": "APMC Khamgaon",
+            "min": 6700,
+            "max": 7350,
+            "modal": 7025
+          },
+          {
+            "market": "APMC Mehekar",
+            "min": 6500,
+            "max": 7105,
+            "modal": 7000
+          },
+          {
+            "market": "APMC Malkapur",
+            "min": 5000,
+            "max": 7700,
+            "modal": 6000
+          }
+        ],
+        "prevMin": 6031,
+        "prevMax": 7050,
+        "prevModal": 6403
+      },
       "cotton": {
         "date": "2026-12-31",
         "markets": [
@@ -587,94 +696,6 @@
         "prevMin": 9300,
         "prevMax": 9700,
         "prevModal": 9508
-      },
-      "soybean": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Deoulgaon Raja",
-          "APMC Sindkhed Raja",
-          "APMC Chikali"
-        ],
-        "min": 6600,
-        "max": 7730,
-        "modal": 7288,
-        "marketPrices": [
-          {
-            "market": "APMC Deoulgaon Raja",
-            "min": 7100,
-            "max": 7595,
-            "modal": 7400
-          },
-          {
-            "market": "APMC Sindkhed Raja",
-            "min": 6900,
-            "max": 7500,
-            "modal": 7300
-          },
-          {
-            "market": "APMC Chikali",
-            "min": 6600,
-            "max": 7730,
-            "modal": 7165
-          }
-        ],
-        "prevMin": 6700,
-        "prevMax": 7650,
-        "prevModal": 7298
-      },
-      "tur": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Sindkhed Raja",
-          "APMC Deoulgaon Raja"
-        ],
-        "min": 6500,
-        "max": 9500,
-        "modal": 8375,
-        "marketPrices": [
-          {
-            "market": "APMC Sindkhed Raja",
-            "min": 8500,
-            "max": 9500,
-            "modal": 9100
-          },
-          {
-            "market": "APMC Deoulgaon Raja",
-            "min": 6500,
-            "max": 9255,
-            "modal": 7650
-          }
-        ],
-        "prevMin": 7300,
-        "prevMax": 10000,
-        "prevModal": 8923
-      },
-      "gram": {
-        "date": "2026-12-31",
-        "markets": [
-          "APMC Chikali",
-          "APMC Deoulgaon Raja"
-        ],
-        "min": 6031,
-        "max": 7050,
-        "modal": 6403,
-        "marketPrices": [
-          {
-            "market": "APMC Chikali",
-            "min": 6500,
-            "max": 7050,
-            "modal": 6775
-          },
-          {
-            "market": "APMC Deoulgaon Raja",
-            "min": 6031,
-            "max": 6031,
-            "modal": 6031
-          }
-        ],
-        "prevMin": 4000,
-        "prevMax": 7425,
-        "prevModal": 6231
       }
     }
   }
